@@ -1,23 +1,41 @@
 {
- "updated": "2026-12-27T01:44:27.444608+00:00",
+ "updated": "2026-12-28T02:15:16.062763+00:00",
  "items": [
   {
    "category": "World",
+   "headline": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+   "summary": "Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠oppositionRadomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led.",
+   "source": "The Guardian +2",
+   "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "top": true,
+   "published": "2026-12-27T22:33:48+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+   "summary": "Bat flung in frustration strikes England supporterRabada lauds Atkinson after crucial inningsCricket South Africa has apologised to a member of England’s Barmy Army supporters group who was struck accidentally by a bat after Aiden Markram’s dismissal on day.",
+   "source": "The Guardian +1",
+   "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+   "top": true,
+   "published": "2026-12-27T19:10:43+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "source": "BBC +1",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "top": true,
+   "published": "2026-12-27T17:51:10+00:00"
+  },
+  {
+   "category": "Health",
    "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
    "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
    "source": "BBC +1",
    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "top": true,
    "published": "2026-12-26T12:10:29+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "US and China agree to extend trade truce by six months",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "source": "BBC +1",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "top": true,
-   "published": "2026-12-24T14:25:11+00:00"
   },
   {
    "category": "Finance",
@@ -30,453 +48,507 @@
   },
   {
    "category": "Sports",
-   "headline": "Australia v New Zealand: third men’s Test, day two – live",
-   "summary": "Updates from the Boxing Day Test at the MCGGet our cricket newsletter The Spin | Get in touch with an emailDeja vu! All of it, every part. For one, another stunning Phillips catch, though it’s probably barely in his top 20.",
+   "headline": "Australia v New Zealand: third men’s Test, day three – live",
+   "summary": "Updates from the Boxing Day Test at the MCGGet our cricket newsletter The Spin | Get in touch with an email49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) Cummins with the Members Stand behind him. Keeper back.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
    "top": true,
-   "published": "2026-12-27T01:29:26+00:00"
+   "published": "2026-12-28T01:53:12+00:00"
   },
   {
    "category": "India",
-   "headline": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
-   "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
+   "headline": "Sheikh Hasina Bangladesh Return News Live: Hasina in Kolkata, to join Awami League march midway, says ex-Bangladesh foreign minister",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-news-live-updates-awami-league-security-11023416/",
    "top": true,
-   "published": "2026-12-27T01:27:52+00:00"
+   "published": "2026-12-28T01:18:24+00:00"
+  },
+  {
+   "category": "Opinion",
+   "headline": "The legal services gap in the trade deal",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/opinion/columns/india-eu-free-trade-agreement-2026-legal-services-11023252/",
+   "top": true,
+   "published": "2026-12-28T01:00:26+00:00"
   },
   {
    "category": "India",
-   "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
-   "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police.",
+   "headline": "Tipra Motha dissolved all committees in a sudden move",
+   "summary": "Though the party said the decision was part of an internal reshuffle matter, sources said the party felt to include leaders who are exclusively loyal to Pradyot Kishore Debbarman.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
+   "url": "https://www.thehindu.com/news/national/tripura/tipra-motha-dissolved-all-committees-in-a-sudden-move/article71863782.ece",
    "top": true,
-   "published": "2026-12-27T01:19:48+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
-   "summary": "Denver Post image casts doubt on decisive turnoverNFL says no clear and obvious evidence to overturn callDefeat ended Denver’s hopes of AFC’s No 1 seedA photo published by the Denver Post suggests that Broncos wide receiver Pat Bryant may have been down by.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
-   "top": true,
-   "published": "2026-12-27T01:17:19+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "top": true,
-   "published": "2026-12-27T00:40:13+00:00"
+   "published": "2026-12-28T00:54:44+00:00"
   },
   {
    "category": "Society",
-   "headline": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-   "summary": "A first look at what is dominating Sunday's front page headlines.",
+   "headline": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+   "summary": "A first look at what is dominating Monday's front page headlines.",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
    "top": true,
-   "published": "2026-12-27T00:30:37+00:00"
+   "published": "2026-12-28T00:53:17+00:00"
   },
   {
-   "category": "Health",
-   "headline": "It could be another bumpy year for the health service as 2027 approaches",
-   "summary": "As Northern Ireland prepares to head to the polls, what are the biggest challenges and changes facing the health service in 2027?",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+   "category": "Opinion",
+   "headline": "In 2026, the glacier had the last word",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/opinion/columns/in-2026-the-glacier-had-the-last-word-11023227/",
    "top": true,
-   "published": "2026-12-27T00:00:09+00:00"
+   "published": "2026-12-28T00:52:54+00:00"
   },
   {
-   "category": "Food",
-   "headline": "New Mexico's spicy take on holiday cookies",
-   "summary": "Only New Mexico could have a state cookie dusted with chile powder. It adds savory spice to a sweet that's especially popular during Christmas season.",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6090608/new-mexicos-spicy-take-on-holiday-cookies",
-   "top": true,
-   "published": "2026-12-26T22:21:32+00:00"
-  },
-  {
-   "category": "Lifestyle",
-   "headline": "Saved for Sunday: The glory of gooch week",
-   "summary": "Merry twixtmas, or as many of us have come to call it, gooch week. Yes, it’s a slang term for the perineum and yes, the fact that it’s a little crude makes it more fun to use.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/the-glory-of-gooch-week",
-   "top": true,
-   "published": "2026-12-26T22:08:06+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-27T00:38:41+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Arab bus driver attacked by group of yeshiva Jews",
-   "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-27T00:12:17+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-   "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-27T00:03:03+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Dominican Republic seizes Cuba-bound fuel shipment",
-   "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-27T00:00:02+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-27T00:00:00+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-   "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-26T23:53:03+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-   "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-26T23:26:07+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-   "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-26T23:25:44+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
-   "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brandsGet our breaking news email, free app or daily news podcastFive Australian retail websites of appliance giant Electrolux are back online and.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-   "top": false,
-   "published": "2026-12-26T23:24:00+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-   "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T23:06:43+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Korean food is having a global moment - but is struggling at home",
-   "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T23:05:52+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "How Europe’s security organisation narrowly avoided a breakdown",
-   "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-   "top": false,
-   "published": "2026-12-26T23:05:52+00:00"
-  },
-  {
-   "category": "World",
-   "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T23:03:13+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "Easy loans, endless debt for Odisha women",
-   "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans.",
+   "category": "Finance",
+   "headline": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+   "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+   "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+   "top": true,
+   "published": "2026-12-28T00:50:46+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+   "summary": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
    "top": false,
-   "published": "2026-12-27T01:07:02+00:00"
+   "published": "2026-12-28T02:04:35+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+   "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T02:00:39+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+   "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s EveExtreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+   "top": false,
+   "published": "2026-12-28T02:00:06+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+   "summary": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T01:52:16+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Third Christmas stampede in Nigeria kills 12",
+   "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T01:29:16+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+   "summary": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approvalThe next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in the.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+   "top": false,
+   "published": "2026-12-28T01:18:43+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Key Malaysian political coalition heeds king, agrees to stay in government",
+   "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T00:52:59+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Serbia’s Saicic set to win presidential vote",
+   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T00:37:14+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "After France, who will shape the Sahel?",
+   "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T00:33:07+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T00:17:14+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T00:09:28+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+   "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "top": false,
+   "published": "2026-12-28T00:00:00+00:00"
+  },
+  {
+   "category": "World",
+   "headline": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+   "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly WednesdayA tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+   "top": false,
+   "published": "2026-12-27T23:39:54+00:00"
   },
   {
    "category": "India",
-   "headline": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-   "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually.",
+   "headline": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
+   "summary": "Government agrees to begin making 58 lakh Kunbi records publicly available from December 28; Jarange gives government three months to fulfil its promises.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+   "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
    "top": false,
-   "published": "2026-12-26T21:42:31+00:00"
+   "published": "2026-12-28T00:47:11+00:00"
   },
   {
    "category": "India",
-   "headline": "Cochin Carnival: curbs on traffic to Fort Kochi",
+   "headline": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+   "summary": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police station in Amritsar district.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+   "top": false,
+   "published": "2026-12-28T00:35:42+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Nature enthusiasts explore biodiversity at Narsingi",
    "summary": "",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-curbs-on-traffic-to-fort-kochi/article71860142.ece",
+   "url": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
    "top": false,
-   "published": "2026-12-26T20:51:47+00:00"
+   "published": "2026-12-28T00:27:50+00:00"
   },
   {
    "category": "India",
-   "headline": "Man, daughter drown in Wayanad river",
+   "headline": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+   "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned the evocative melodies of ‘Oru Vadakkan.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+   "top": false,
+   "published": "2026-12-28T00:14:48+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Demand up in smoke: As exports dry up, tobacco farmers bat for foreign investment",
    "summary": "",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/demand-up-in-smoke-as-exports-dry-up-tobacco-farmers-bat-for-foreign-investment-11023319/",
    "top": false,
-   "published": "2026-12-26T20:51:06+00:00"
+   "published": "2026-12-28T00:00:42+00:00"
   },
   {
    "category": "India",
-   "headline": "Rare newspaper archives to go online by Ugadi",
-   "summary": "C. Raghavachari Media Academy signs MoU with Manasu Foundation to provide free access to digitised collection.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
-   "top": false,
-   "published": "2026-12-26T20:01:00+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
-   "summary": "Filmmaker Adoor Gopalakrishnan inaugurated the day-long celebrations named ‘Madhuparvam’.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece",
-   "top": false,
-   "published": "2026-12-26T19:54:10+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "Kochi Mayor alleges political bias in cleanliness rankings; Opposition blames UDF council for city’s slide",
-   "summary": "From the previous best ranking of 50 among the cleanest cities in India in 2024-25, Kochi slipped to 81st position in the latest ranking for 2025-26.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/kochi-mayor-alleges-political-bias-in-cleanliness-rankings-opposition-blames-udf-council-for-citys-slide/article71859182.ece",
-   "top": false,
-   "published": "2026-12-26T19:53:13+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "A year into its tenure, UDF council claims gains in civic services, financial management",
-   "summary": "Mayor says the administration has brought down annual expenditure on biomedical waste management from ₹8.5 crore to ₹80 lakh, cleared outstanding payments worth ₹3.5 crore, and submitted five revenue-generating projects for approval under the Centre’s Urban.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/a-year-into-its-tenure-udf-council-claims-gains-in-civic-services-financial-management/article71859046.ece",
-   "top": false,
-   "published": "2026-12-26T19:50:11+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "LDF, BJP give Kochi Corpn.’s UDF council zero marks for first year in office",
-   "summary": "The LDF alleges that the UDF is passing off projects initiated by the previous council as its own achievements, while questioning its claims on waterlogging mitigation and waste management.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/kerala/ldf-bjp-give-kochi-corpns-udf-council-zero-marks-for-first-year-in-office/article71859041.ece",
-   "top": false,
-   "published": "2026-12-26T19:48:02+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
-   "summary": "The protection was extended periodically thereafter, including during the COVID-19 pandemic, and was last extended till December 31, 2026.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece",
-   "top": false,
-   "published": "2026-12-26T19:24:37+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
-   "summary": "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-   "top": false,
-   "published": "2026-12-26T19:07:14+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "TVK’s new office-bearers list features deceased leader and an office-bearer from rival party",
-   "summary": "The party names former DMK MLA C. Shanmugam, who had passed away, and AMMK functionary R. Sundarraj as joint organisers.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
-   "top": false,
-   "published": "2026-12-26T19:06:19+00:00"
-  },
-  {
-   "category": "India",
-   "headline": "NIA again recovers large explosive materials in Lanjhi IED blast of 2021 in Jharkhand",
-   "summary": "This is the fourth recovery made on the basis of disclosures made by accused Ravi Singh Sardar during his NIA custody remand, which was extended by five days.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/jharkhand/nia-again-recovers-large-explosive-materials-in-lanjhi-ied-blast-of-2021-in-jharkhand/article71859788.ece",
-   "top": false,
-   "published": "2026-12-26T19:05:17+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "The year a Green surge changed London's politics",
-   "summary": "A look back at what has been a busy political year for London.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T18:02:47+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-   "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year planSuccessive governments have run scared of tackling Britain’s drug epidemic, and it’s harming the economy.Drug dealing may be a.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-   "top": false,
-   "published": "2026-12-26T16:00:26+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-   "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three yearsDelays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found.The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-   "top": false,
-   "published": "2026-12-26T15:15:50+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+   "headline": "PM Modi calls for Nasha Mukt Bharat Jan Andolan, drug abuse awareness for youth",
    "summary": "",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/narendra-modi-nasha-mukt-bharat-jan-andolan-11023355/",
    "top": false,
-   "published": "2026-12-26T12:38:21+00:00"
+   "published": "2026-12-28T00:00:33+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Snowed in for two weeks in Kargil, truck drivers make do with depleting rations – and kindness of locals",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/kargil-snowfall-truckers-stranded-11023292/",
+   "top": false,
+   "published": "2026-12-28T00:00:26+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Sheikh Hasina return: Will provide security up to border, says Bengal CM; her supporters wait at Petrapole",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-bengal-petrapole-border-security-suvendu-adhikari-11023307/",
+   "top": false,
+   "published": "2026-12-28T00:00:25+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Congress finalises tie-up with two regional parties as Shivakumar flies down to Goa",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/congress-finalises-tie-up-with-two-regional-parties-as-shivakumar-flies-down-to-goa-11023303/",
+   "top": false,
+   "published": "2026-12-27T23:50:56+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Partition’s ‘invisible’ refugees now a step closer to home of their own in Gadchiroli",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/partition-refugees-rehabilitation-maharashtra-gadchiroli-land-rights-11023329/",
+   "top": false,
+   "published": "2026-12-27T23:50:32+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "Cyber sleuths in Bengaluru track AI-powered attacks on fintech firms",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/ai-cyber-attacks-fintech-banks-india-payment-gateway-hack-11023316/",
+   "top": false,
+   "published": "2026-12-27T23:50:28+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "American couple held in Jaipur filmed minors using hidden cameras in US: Police",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/jaipur-american-couple-james-brady-mckneely-shelby-arrest-child-abuse-case-11023296/",
+   "top": false,
+   "published": "2026-12-27T23:50:09+00:00"
+  },
+  {
+   "category": "India",
+   "headline": "All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/india/sheikh-hasina-return-bangladesh-border-petrapole-security-awami-league-11023297/",
+   "top": false,
+   "published": "2026-12-27T23:50:06+00:00"
   },
   {
    "category": "Politics",
-   "headline": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
-   "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
-   "source": "NPR",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
-   "top": false,
-   "published": "2026-12-26T12:38:18+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
-   "summary": "Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemakingWe are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list.",
+   "headline": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+   "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warnsAndy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+   "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
    "top": false,
-   "published": "2026-12-26T12:00:22+00:00"
+   "published": "2026-12-28T00:01:05+00:00"
   },
   {
    "category": "Politics",
-   "headline": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
-   "summary": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
+   "headline": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+   "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raidTony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+   "top": false,
+   "published": "2026-12-28T00:01:04+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "What are the Trump administration's goals with Cuba?",
+   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "top": false,
+   "published": "2026-12-27T22:01:22+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "top": false,
+   "published": "2026-12-27T21:12:10+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+   "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-26T11:12:48+00:00"
+   "published": "2026-12-27T18:22:24+00:00"
   },
   {
    "category": "Politics",
-   "headline": "New national walking routes to be created alongside rivers in England",
-   "summary": "The government said it will fund a new two-mile walk along the River Brent that will connect parks.",
+   "headline": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+   "summary": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave wayWhen Fiona Garrett received the news in January that her 23-year-old son had died suddenly, her mind raced through possibilities.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+   "top": false,
+   "published": "2026-12-27T16:00:55+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+   "summary": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICOReform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+   "top": false,
+   "published": "2026-12-27T14:00:54+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+   "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
+   "top": false,
+   "published": "2026-12-27T13:09:53+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+   "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+   "top": false,
+   "published": "2026-12-27T13:01:26+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+   "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+   "top": false,
+   "published": "2026-12-27T13:01:23+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+   "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forcesThe UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+   "top": false,
+   "published": "2026-12-27T12:00:52+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+   "summary": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+   "top": false,
+   "published": "2026-12-27T10:34:07+00:00"
+  },
+  {
+   "category": "Politics",
+   "headline": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+   "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-26T10:59:20+00:00"
+   "published": "2026-12-27T10:29:17+00:00"
   },
   {
    "category": "Politics",
-   "headline": "Ahead of 2028, Vance navigates the VP trap",
-   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "headline": "The president is now in charge of picking the head of the Copyright Office",
+   "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
    "source": "NPR",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
    "top": false,
-   "published": "2026-12-26T10:00:00+00:00"
+   "published": "2026-12-27T10:00:00+00:00"
   },
   {
    "category": "Politics",
-   "headline": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
-   "summary": "The Guardian has been shadowing outreach workers since September.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
-   "top": false,
-   "published": "2026-12-26T08:16:12+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
-   "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before electionLabour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-   "top": false,
-   "published": "2026-12-26T05:00:13+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-   "top": false,
-   "published": "2026-12-25T17:30:01+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-   "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a weekNeil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-   "top": false,
-   "published": "2026-12-25T13:00:54+00:00"
-  },
-  {
-   "category": "Politics",
-   "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
    "source": "NPR",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
    "top": false,
-   "published": "2026-12-25T10:56:42+00:00"
+   "published": "2026-12-27T07:31:29+00:00"
   },
   {
-   "category": "Politics",
-   "headline": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expertBritain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+   "category": "Governance",
+   "headline": "Is a third front a viable option in Maharashtra? What history shows",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/maharashtra-third-front-politics-supriya-sule-bjp-shiv-sena-ncp-congress-11023264/",
    "top": false,
-   "published": "2026-12-25T08:00:47+00:00"
+   "published": "2026-12-28T00:00:44+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "AAP wrests seat from Congress, adds intrigue to Chandigarh mayoral contest",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/chandigarh-mc-mayor-race-polls-aap-ward-19-repoll-lalit-mohan-bjp-sad-11022975/",
+   "top": false,
+   "published": "2026-12-27T12:46:10+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "Why Bengaluru’s ministers snubbed CM Shivakumar ahead of civic polls",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/bengaluru-ministers-snub-shivakumar-civic-polls-11022881/",
+   "top": false,
+   "published": "2026-12-27T10:58:55+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "Mohammad Shami begins new innings, joins RLD days after attending PM Modi’s rally",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/mohammed-shami-joins-rld-jayant-chaudhary-amroha-2027-uttar-pradesh-polls-bjp-nda-11022797/",
+   "top": false,
+   "published": "2026-12-27T10:06:15+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "Will Rahul Gandhi’s ‘gaddar’ jibes lead to further rejig in ‘tattering’ INDIA bloc",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/rahul-gandhis-gaddar-gamble-will-it-strengthen-congress-or-isolate-it-11022784/",
+   "top": false,
+   "published": "2026-12-27T09:26:43+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "In first list for Goa polls, Congress bets on sitting MLAs, new faces, turncoats",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/goa-polls-congress-sitting-mlas-new-faces-turncoats-first-list-11022155/",
+   "top": false,
+   "published": "2026-12-27T01:30:29+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "Arakshan-mukt Bharat remark: In eye of a political storm, ex-BJP MLA who was given pardon by Yogi govt in SP legislator’s murder",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/arakshan-mukt-bharat-remark-in-eye-of-a-political-storm-ex-bjp-mla-who-was-given-pardon-by-yogi-govt-in-sp-legislators-murder-11022231/",
+   "top": false,
+   "published": "2026-12-27T01:30:26+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "Inside Congress’s first Punjab list: Navjot Sidhu getting axe to missing Pargat Singh, Partap Bajwa",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/congress-first-punjab-list-navjot-sidhu-getting-axe-missing-pargat-singh-partap-bajwa-11022156/",
+   "top": false,
+   "published": "2026-12-27T01:20:40+00:00"
   },
   {
    "category": "Governance",
@@ -489,48 +561,57 @@
   },
   {
    "category": "Governance",
-   "headline": "We can be heroes: the inspiring people we met around the world in 2026",
-   "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood outEdwin Lusichi had planned on being a priest.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+   "headline": "How BJP kept its edge in Chandigarh’s 2026 civic polls: Know the 5 reasons",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/chandigarh-municipal-corporation-2026-bjp-five-factors-aap-congress-11021861/",
    "top": false,
-   "published": "2026-12-25T13:00:53+00:00"
+   "published": "2026-12-26T09:55:05+00:00"
   },
   {
    "category": "Governance",
-   "headline": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
-   "summary": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies surviveIn the white-panelled room lie seven small arcs, beeping.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+   "headline": "BJP-SAD wins Chandigarh ahead of Punjab elections, AAP faces a rout",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/in-battle-for-chandigarh-bjp-trumps-congress-aap-routed-11021776/",
    "top": false,
-   "published": "2026-12-24T12:00:24+00:00"
+   "published": "2026-12-26T08:48:58+00:00"
   },
   {
    "category": "Governance",
-   "headline": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
-   "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residentsThe vineyard’s leaves were still wet from being sprayed with pesticides on a sweltering summer’s day in South Africa’s winelands when Maria and her team went out to harvest the grapes.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+   "headline": "From 14 seats to just 2: What went wrong for AAP in Chandigarh civic polls?",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/aap-chandigarh-civic-poll-results-2026-evm-punjab-strategy-11021745/",
    "top": false,
-   "published": "2026-12-23T07:00:25+00:00"
+   "published": "2026-12-26T08:12:47+00:00"
   },
   {
    "category": "Governance",
-   "headline": "Life on $3 a month: Uganda’s refugees describe daily struggle as aid runs dry",
-   "summary": "The country that houses 2 million refugees can only offer dwindling amounts of assistance, leaving people with little food, soap, sugar or cooking oilWhen four of his family were killed during fighting in the Democratic Republic of the Congo (DRC) in 2024.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/22/life-on-3-a-month-ugandas-refugees-describe-daily-struggle-as-aid-runs-dry",
+   "headline": "Theme song of AAP, Opposition campaigns, why women hold the key to Punjab polls",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/why-women-hold-the-key-to-punjab-polls-11021188/",
    "top": false,
-   "published": "2026-12-22T10:00:49+00:00"
+   "published": "2026-12-26T01:30:31+00:00"
   },
   {
    "category": "Governance",
-   "headline": "Tom Brown’s special recipe: the porridge saving lives in Nigeria",
-   "summary": "As US aid cuts have threatened malnutrition supplements, a locally produced mix of cereal, soya beans and peanuts enriched with fish powder is plugging the gapHabiba Isa knew her daughter was fading even before health workers at a clinic in Zajeri, north-east Nigeria, confirmed her fears.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/global-development/2026/dec/21/health-tom-brown-porridge-maiduguri-borno-nigeria-us-aid-cuts-malnutrition",
+   "headline": "PDP said it would back Omar on five new MLAs. Then why is it against NC moving court?",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/pdp-back-omar-abdullah-five-new-mlas-against-national-conference-11021259/",
    "top": false,
-   "published": "2026-12-21T10:00:33+00:00"
+   "published": "2026-12-26T01:24:05+00:00"
+  },
+  {
+   "category": "Governance",
+   "headline": "Why Mumbai BJP firebrand has taken gloves off in fight with Raj Thackeray",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/political-pulse/why-mumbai-bjp-firebrand-has-taken-gloves-off-in-fight-with-raj-thackeray-11021201/",
+   "top": false,
+   "published": "2026-12-26T01:20:58+00:00"
   },
   {
    "category": "Finance",
@@ -549,6 +630,15 @@
    "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
    "top": false,
    "published": "2026-12-26T08:00:16+00:00"
+  },
+  {
+   "category": "Finance",
+   "headline": "Oil Industry seeks removal of windfall tax on fuel exports",
+   "summary": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
+   "top": false,
+   "published": "2026-12-25T17:24:24+00:00"
   },
   {
    "category": "Finance",
@@ -641,22 +731,85 @@
    "published": "2026-12-24T10:55:41+00:00"
   },
   {
-   "category": "Finance",
-   "headline": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-   "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debtThe pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "category": "Business",
+   "headline": "You don't need a receipt - your rights to return Christmas presents",
+   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-24T06:00:54+00:00"
+   "published": "2026-12-28T00:45:30+00:00"
   },
   {
-   "category": "Finance",
-   "headline": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-   "summary": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of livingWorkers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+   "category": "Business",
+   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-24T06:00:53+00:00"
+   "published": "2026-12-27T22:57:46+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "summary": "The incident had no ​impact ‌on the bank’s operations ‌or business ​continuity.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "top": false,
+   "published": "2026-12-27T19:18:23+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T19:16:26+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "All about fixed income laddering",
+   "summary": "While conceptually straightforward, laddering solves two classic tensions in debt investing: locking in returns over longer horizons without sacrificing periodic access to cash and exposing an entire lump sum to a single interest-rate environment.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/all-about-fixed-income-laddering/article71861347.ece",
+   "top": false,
+   "published": "2026-12-27T17:22:27+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Chasing the ghost price trap",
+   "summary": "From silk saris to share prices, our wallets suffer whenever we let a stranger’s first number do our thinking for us.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/chasing-the-ghost-price-trap/article71861334.ece",
+   "top": false,
+   "published": "2026-12-27T17:22:14+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Car sale: Why must seller be at the buyer’s mercy?",
+   "summary": "Why should seller’s release from liability depend on an act that the buyer is required to perform but that the seller cannot enforce?",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/car-sale-why-must-seller-be-at-the-buyers-mercy/article71861322.ece",
+   "top": false,
+   "published": "2026-12-27T17:22:01+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Record rush to court before no-fault evictions ended",
+   "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T08:03:38+00:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+   "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+   "top": false,
+   "published": "2026-12-27T03:13:23+00:00"
   },
   {
    "category": "Business",
@@ -713,76 +866,22 @@
    "published": "2026-12-26T15:24:06+00:00"
   },
   {
-   "category": "Business",
-   "headline": "High waste cotton price hits open end spinning mills",
-   "summary": "From ₹123 a kg last month, price of cotton waste comber noil has spiralled into ₹135 a kg, forcing many open-end spinning mills to suspend production.",
+   "category": "Education",
+   "headline": "Pondicherry University to launch five online degrees in January 2027",
+   "summary": "The launch marks a new chapter for the University’s Centre for Distance and Online Education (CDOE), formerly the Directorate of Distance Education.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/cities/Coimbatore/high-waste-cotton-price-hits-open-end-spinning-mills/article71859732.ece",
+   "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
    "top": false,
-   "published": "2026-12-26T15:20:40+00:00"
+   "published": "2026-12-27T05:14:42+00:00"
   },
   {
-   "category": "Business",
-   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T09:50:53+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "What we know so far about the IIT-Accenture campus recruitment row",
-   "summary": "Accenture has denied offers to several candidates across many IITs that it had shortlisted, citing malpractice during its campus recruitment process; IITs have written to Accenture asking for evidence.",
+   "category": "Education",
+   "headline": "How spotting mistakes in an AI answer could be a new study habit for students",
+   "summary": "The classroom of the future should not simply teach students how to use AI, but how to interrogate it.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+   "url": "https://www.thehindu.com/education/how-spotting-mistakes-in-an-ai-answer-could-be-a-new-study-habit-for-students/article71848057.ece",
    "top": false,
-   "published": "2026-12-26T07:44:37+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "At 100, Kirloskar Brothers commits to innovations, sustainability",
-   "summary": "KBL Chairman and Managing Director Sanjay Kirloskar attributed the milestone to generations of employees, customer trust and the company’s commitment to engineering.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/at-100-kirloskar-brothers-commits-to-innovations-sustainability/article71856951.ece",
-   "top": false,
-   "published": "2026-12-26T05:14:41+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "LLMjacking: Hackers hijack AI access, leaving enterprises with crores in cloud bills",
-   "summary": "An underground market is reselling stolen API keys and compromised cloud access to AI models.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-   "top": false,
-   "published": "2026-12-26T02:06:35+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "From seafarers to shipyards: India’s maritime wake up call",
-   "summary": "The Indian-flagged fleet reached 1,609 ships, with a combined 14.33 million gross tonnes, by mid-2026, a 36% increase in tonnage since 2015. Yet, India accounts for only 1.2% of global ship ownership.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/Industry/from-seafarers-to-shipyards-indias-maritime-wake-up-call/article71857062.ece",
-   "top": false,
-   "published": "2026-12-26T02:04:40+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
-   "summary": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-   "top": false,
-   "published": "2026-12-25T17:36:19+00:00"
-  },
-  {
-   "category": "Business",
-   "headline": "Oil Industry seeks removal of windfall tax on fuel exports",
-   "summary": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-   "top": false,
-   "published": "2026-12-25T17:24:24+00:00"
+   "published": "2026-12-27T03:09:34+00:00"
   },
   {
    "category": "Education",
@@ -902,22 +1001,13 @@
    "published": "2026-12-26T06:45:03+00:00"
   },
   {
-   "category": "Education",
-   "headline": "Looking back at the trends that impacted higher education in the past year",
-   "summary": "Focus on skill development, the entry of AI, the rejigging of traditional courses, and international campuses being established in the country are changing the direction of higher education in India.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/education/looking-back-at-the-trends-that-impacted-higher-education-in-the-past-year/article71841812.ece",
+   "category": "Environment",
+   "headline": "Natural return: New Yorkers can now choose to be composted after death",
+   "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
    "top": false,
-   "published": "2026-12-26T06:20:30+00:00"
-  },
-  {
-   "category": "Education",
-   "headline": "Considering the concept of merit in university admissions",
-   "summary": "Do the new admission rules in Delhi University makes higher education more equitable or academically sound?",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/education/considering-the-concept-of-merit-in-university-admissions/article71856170.ece",
-   "top": false,
-   "published": "2026-12-26T05:53:41+00:00"
+   "published": "2026-12-27T13:00:51+00:00"
   },
   {
    "category": "Environment",
@@ -939,6 +1029,15 @@
   },
   {
    "category": "Environment",
+   "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
+   "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before electionLabour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "top": false,
+   "published": "2026-12-26T05:00:13+00:00"
+  },
+  {
+   "category": "Environment",
    "headline": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
    "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations.",
    "source": "Mongabay",
@@ -954,15 +1053,6 @@
    "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
    "top": false,
    "published": "2026-12-25T14:43:02+00:00"
-  },
-  {
-   "category": "Environment",
-   "headline": "Italian town votes on granting rights to bees as sentient beings in European first",
-   "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes globalAn Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world.Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-   "top": false,
-   "published": "2026-12-25T14:00:56+00:00"
   },
   {
    "category": "Environment",
@@ -1046,13 +1136,22 @@
    "published": "2026-12-24T21:12:24+00:00"
   },
   {
-   "category": "Environment",
-   "headline": "From shark meat to turtle eggs, stories that helped make a difference",
-   "summary": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether.",
-   "source": "Mongabay",
-   "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
+   "category": "Climate & Energy",
+   "headline": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
+   "summary": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity gridGet our breaking news email, free app or daily news podcastThe superhuman figures stand strong and heroic in a sequence of power poses.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
    "top": false,
-   "published": "2026-12-24T18:03:33+00:00"
+   "published": "2026-12-27T14:00:55+00:00"
+  },
+  {
+   "category": "Climate & Energy",
+   "headline": "What happened in Türkiye? Picking through the wreckage of Cop31",
+   "summary": "The fallout from a fractious summit and the fight over climate action• Don’t get Down to Earth delivered to your inbox?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+   "top": false,
+   "published": "2026-12-27T07:00:43+00:00"
   },
   {
    "category": "Climate & Energy",
@@ -1154,13 +1253,103 @@
    "published": "2026-12-21T10:32:31+00:00"
   },
   {
-   "category": "Climate & Energy",
-   "headline": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-   "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously expected.The bill for decommissioning the state-owned site in Cumbria is now forecast to cost £190.7bn, according to financial accounts.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "category": "Science",
+   "headline": "US northeast braces for another powerful winter storm",
+   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-20T07:00:02+00:00"
+   "published": "2026-12-27T22:04:40+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T21:44:10+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+   "top": false,
+   "published": "2026-12-27T16:03:59+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Human skin inspires an ingenious new coating that fights fire and repels water",
+   "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+   "top": false,
+   "published": "2026-12-27T11:04:16+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "The sky's the limit - what can you do with a school that cost £1?",
+   "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T09:22:35+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "New Manx scheme could pay landowners to help nature",
+   "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T07:17:44+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Beavers and their baby create new wetland habitat",
+   "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T07:14:48+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Rise in rare bird sightings part of climate change",
+   "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T07:08:19+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Can putting away digital screens make for a happier life?",
+   "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T06:38:24+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Blocking just one protein supercharges the immune system against cancer",
+   "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+   "top": false,
+   "published": "2026-12-27T01:41:20+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "Autism’s many genetic causes may share a surprising biological connection",
+   "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice.",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+   "top": false,
+   "published": "2026-12-27T00:46:06+00:00"
   },
   {
    "category": "Science",
@@ -1170,6 +1359,15 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
    "top": false,
    "published": "2026-12-26T17:47:54+00:00"
+  },
+  {
+   "category": "Science",
+   "headline": "US storm continues to disrupt holiday travel",
+   "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-26T15:12:08+00:00"
   },
   {
    "category": "Science",
@@ -1190,112 +1388,40 @@
    "published": "2026-12-25T12:33:38+00:00"
   },
   {
-   "category": "Science",
-   "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+   "category": "Space",
+   "headline": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+   "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
    "top": false,
-   "published": "2026-12-25T09:14:22+00:00"
+   "published": "2026-12-27T16:30:24+00:00"
   },
   {
-   "category": "Science",
-   "headline": "Ozempic may become less effective every time you stop and restart it",
-   "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+   "category": "Space",
+   "headline": "Our 6 favorite astrophotos of 2026, captured by you",
+   "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
    "top": false,
-   "published": "2026-12-25T08:56:25+00:00"
+   "published": "2026-12-27T13:00:00+00:00"
   },
   {
-   "category": "Science",
-   "headline": "How the West's new animal arrivals are settling in",
-   "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+   "category": "Space",
+   "headline": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+   "summary": "Two astronauts continued their work restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
    "top": false,
-   "published": "2026-12-25T08:32:25+00:00"
+   "published": "2026-12-27T11:00:00+00:00"
   },
   {
-   "category": "Science",
-   "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "category": "Space",
+   "headline": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
    "top": false,
-   "published": "2026-12-25T01:21:15+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-   "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T21:34:42+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T20:54:43+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "Couple told to move caravan parked outside their flood-wrecked home",
-   "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T18:33:42+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "UNESCO warns that a Mediterranean tsunami is inevitable",
-   "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-   "top": false,
-   "published": "2026-12-24T17:40:53+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-   "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T14:53:43+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "Eating more fiber helps lower blood pressure, and we may finally know why",
-   "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-   "top": false,
-   "published": "2026-12-24T14:22:59+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T14:22:48+00:00"
-  },
-  {
-   "category": "Science",
-   "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T12:52:12+00:00"
+   "published": "2026-12-27T05:05:00+00:00"
   },
   {
    "category": "Space",
@@ -1397,40 +1523,130 @@
    "published": "2026-12-25T13:00:53+00:00"
   },
   {
-   "category": "Space",
-   "headline": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-   "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+   "category": "Technology",
+   "headline": "Indian courts have more than 50 million pending cases - can AI help?",
+   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-25T13:00:00+00:00"
+   "published": "2026-12-28T00:20:31+00:00"
   },
   {
-   "category": "Space",
-   "headline": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "category": "Technology",
+   "headline": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
+   "summary": "Party MP Jairam Ramesh accuses the government of “bulldozing” the Nicobar project and seeks the high powered committee report be made public.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece",
    "top": false,
-   "published": "2026-12-25T05:05:00+00:00"
+   "published": "2026-12-27T16:56:45+00:00"
   },
   {
-   "category": "Space",
-   "headline": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-   "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+   "category": "Technology",
+   "headline": "Does borderline cholesterol mean a risk of heart disease?",
+   "summary": "Nearly nine in 10 Indian adults have at least one abnormal lipid level, with low good cholesterol being the most common; cardiologists explain how overall risk guides treatment.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/does-borderline-cholesterol-mean-a-risk-of-heart-disease/article71840853.ece",
    "top": false,
-   "published": "2026-12-24T19:08:06+00:00"
+   "published": "2026-12-27T15:02:49+00:00"
   },
   {
-   "category": "Space",
-   "headline": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
-   "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+   "category": "Technology",
+   "headline": "Study outlines why 25-village Assam cluster treats endangered apes as neighbours",
+   "summary": "The researchers conducted 200 semi-structured interviews across 10 villages in the Barekuri area of Tinsukia district to understand the relationship between humans and hoolock gibbons.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/study-outlines-why-25-village-assam-cluster-treats-endangered-apes-as-neighbours/article71862063.ece",
    "top": false,
-   "published": "2026-12-24T19:00:00+00:00"
+   "published": "2026-12-27T14:34:16+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "top": false,
+   "published": "2026-12-27T14:00:53+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+   "summary": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession• The best espresso machines for your home, testedStilosa is Italian for stylish or elegant – so it’s strange that looks are the De’Longhi Stilosa’s weakest aspect.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+   "top": false,
+   "published": "2026-12-27T10:00:49+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+   "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to dateIn some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+   "top": false,
+   "published": "2026-12-27T10:00:48+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges",
+   "summary": "The year-ender episode examines infectious disease outbreaks, advances in cancer treatment, lenacapavir for HIV prevention, India’s HPV vaccination campaign, artificial intelligence in healthcare, GLP-1 drugs and more.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-65-looks-back-at-2026s-major-health-developments-advances-and-challenges/article71861349.ece",
+   "top": false,
+   "published": "2026-12-27T07:42:35+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+   "summary": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+   "top": false,
+   "published": "2026-12-27T07:28:24+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Jammu teeth fossils point to a pocket-sized relative of hippos",
+   "summary": "Researchers have named the species Lilliputia gujjarorum, after the island of Lilliput in Jonathan Swift’s Gulliver’s Travels and the Gujjar people of Rajouri district.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece",
+   "top": false,
+   "published": "2026-12-27T07:13:30+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Why extreme heat hits India’s women harder",
+   "summary": "Rising temperatures are making women angrier, yet the psychological toll remains overlooked in public health.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/extreme-heat-and-womens-health/article71830325.ece",
+   "top": false,
+   "published": "2026-12-27T06:39:05+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "The invisible population: how India erases intersex persons",
+   "summary": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece",
+   "top": false,
+   "published": "2026-12-27T05:38:41+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Which are India’s earthworms? Lack of DNA data leaves them unmapped",
+   "summary": "Knowing which species of earthworms are present on farmland could help experts say which tillage and crop residue management practices could encourage them to alleviate water scarcity or a lack of soil nutrients.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
+   "top": false,
+   "published": "2026-12-27T04:45:51+00:00"
+  },
+  {
+   "category": "Technology",
+   "headline": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+   "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
+   "top": false,
+   "published": "2026-12-27T01:27:52+00:00"
   },
   {
    "category": "Technology",
@@ -1440,132 +1656,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
    "top": false,
    "published": "2026-12-26T16:00:26+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Wait for the sun before counting steps, doctors advise",
-   "summary": "Chilly mornings and warmer afternoons are raising respiratory concerns, with pulmonologists advising early risers, particularly senior citizens and those with existing lung conditions, to take precautions.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/telangana/wait-for-the-sun-before-counting-steps-doctors-advise/article71859560.ece",
-   "top": false,
-   "published": "2026-12-26T15:49:22+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "‘Being asked to give up ancestral village in exchange for returning to others’: Nicobar islanders",
-   "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
-   "top": false,
-   "published": "2026-12-26T15:45:48+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Massive missions and family play-alongs: 15 great games to binge on into next year",
-   "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites● The best film and TV to slob out with007 First Light PS5, Xbox.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
-   "top": false,
-   "published": "2026-12-26T15:00:25+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-   "summary": "Brands are turning to older digital creators as they realise the spending power of the women they reachOnline influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-   "top": false,
-   "published": "2026-12-26T15:00:24+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "IPA opposes data exclusivity, warns of delays in affordable generic medicines",
-   "summary": "Indian Pharmaceutical Alliance challenges the argument that stronger data protection is necessary to attract investment in pharmaceutical research.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece",
-   "top": false,
-   "published": "2026-12-26T12:52:18+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Annual report 2026: Telangana records 3,524 NDPS cases, 7,577 arrests up to December 10; 617 students booked in drug cases",
-   "summary": "State records 3,524 NDPS cases and 7,577 arrests up to December 10; 617 students booked in drug-related cases this year, against 406 in 2025.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/telangana/annual-report-2026-telangana-records-3524-ndps-cases-7577-arrests-up-to-december-10-617-students-booked-in-drug-cases/article71858739.ece",
-   "top": false,
-   "published": "2026-12-26T11:00:27+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Cash for cachet: tech bros are buying their way into fashion and film",
-   "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption?The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-   "top": false,
-   "published": "2026-12-26T11:00:22+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Despite nest protection, trawlers and unused TEDs endanger olive ridleys off Andhra Pradesh coast",
-   "summary": "Boat owners say Turtle Excluder Devices are difficult to use, and due to poor enforcement, mechanised trawlers operate illegally in zones where turtles breed, feed, and migrate.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/despite-nest-protection-trawlers-and-unused-teds-endanger-olive-ridleys-off-andhra-pradesh-coast/article71855874.ece",
-   "top": false,
-   "published": "2026-12-26T02:34:43+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
-   "summary": "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
-   "top": false,
-   "published": "2026-12-26T02:32:54+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "German voice actors who fear being dubbed out of existence by AI",
-   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T00:15:05+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Ebola cases in rebel-held Congo exceed official figures, documents show",
-   "summary": "Local authorities ‌in ⁠areas held by Rwanda-backed rebels have ⁠recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases ​and 7 deaths ‌in those areas.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
-   "top": false,
-   "published": "2026-12-25T16:49:33+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
-   "summary": "Health Department directs DHOs to inspect registered and unauthorised ART clinics, IVF centres and surrogacy facilities; warns of cancellation of licences and criminal action against violators.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-orders-state-wide-inspections-of-ivf-centres-over-illegal-egg-harvesting-racket-in-telangana/article71855835.ece",
-   "top": false,
-   "published": "2026-12-25T16:23:55+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
-   "summary": "Policy proposes annual health checks for women aged 35 and above, health cards, specialist clinics and measures to curb avoidable hysterectomies.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece",
-   "top": false,
-   "published": "2026-12-25T16:23:32+00:00"
-  },
-  {
-   "category": "Technology",
-   "headline": "The invisible population: how India erases intersex persons",
-   "summary": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece",
-   "top": false,
-   "published": "2026-12-25T16:21:00+00:00"
   },
   {
    "category": "AI",
@@ -1704,6 +1794,42 @@
   },
   {
    "category": "Health",
+   "headline": "Parents urged to swap screens for balls and bats or risk skills crisis",
+   "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T21:37:11+00:00"
+  },
+  {
+   "category": "Health",
+   "headline": "Why 2027 could be a bumpy year for NI's health service",
+   "summary": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T09:28:35+00:00"
+  },
+  {
+   "category": "Health",
+   "headline": "NIMHANS adds 215 apps to mental health repository after fresh review",
+   "summary": "Updated repository lists apps that meet minimum quality standards; researchers caution that inclusion does not indicate clinical effectiveness.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/karnataka/nimhans-adds-215-apps-to-mental-health-repository-after-fresh-review/article71853110.ece",
+   "top": false,
+   "published": "2026-12-25T04:35:38+00:00"
+  },
+  {
+   "category": "Health",
+   "headline": "Silent killer: On the Odisha asphyxiation deaths",
+   "summary": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+   "top": false,
+   "published": "2026-12-25T03:41:09+00:00"
+  },
+  {
+   "category": "Health",
    "headline": "What it's like to work the Christmas shift - by those on the NHS front line",
    "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
    "source": "BBC",
@@ -1731,12 +1857,39 @@
   },
   {
    "category": "Health",
+   "headline": "Diabetes treatment moves beyond metformin as doctors adopt personalised approach",
+   "summary": "New recommendations give greater weight to heart and kidney protection and weight management, but the higher cost of new medicines could put them beyond the reach of many patients.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/diabetes-treatment-moves-beyond-metformin-as-doctors-adopt-personalised-approach/article71852947.ece",
+   "top": false,
+   "published": "2026-12-24T15:13:43+00:00"
+  },
+  {
+   "category": "Health",
+   "headline": "Fruit intake and health outcomes: more than meets the eye",
+   "summary": "While we know that fruits are essential components of a balanced diet, merely increasing fruit availability may not bring down the chronic disease burden.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/fruit-intake-and-health-outcomes-more-than-meets-the-eye/article71847736.ece",
+   "top": false,
+   "published": "2026-12-24T14:23:18+00:00"
+  },
+  {
+   "category": "Health",
    "headline": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
    "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
    "top": false,
    "published": "2026-12-24T12:08:05+00:00"
+  },
+  {
+   "category": "Health",
+   "headline": "Relooking India’s healthcare spending: making less work more efficiently",
+   "summary": "India must work towards making its public health systems more efficient, invest in human resources and step up its preventive healthcare programmes.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/health/relooking-indias-healthcare-spending-making-less-work-more-efficiently/article71834222.ece",
+   "top": false,
+   "published": "2026-12-24T11:30:26+00:00"
   },
   {
    "category": "Health",
@@ -1764,69 +1917,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
    "top": false,
    "published": "2026-12-24T09:11:00+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "I struggle to eat since having cancer - Christmas is daunting",
-   "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-24T06:11:50+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "Restricting children’s access to social media leads to drop in online harm: Australian study",
-   "summary": "While 6.1% of children had received an intimate video or photo before the limits were enforced, six months after, that had dropped to 4.1%.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/restricting-childrens-access-to-social-media-leads-to-drop-in-online-harm-australian-study/article71849584.ece",
-   "top": false,
-   "published": "2026-12-24T05:45:55+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "T.N. to implement comprehensive newborn screening programme for 7 rare genetic diseases",
-   "summary": "The programme will cover babies born in government health facilities on a hub-and-spoke model at a cost of around ₹6.99 crore.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece",
-   "top": false,
-   "published": "2026-12-24T05:05:19+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "Kenya officially Ebola-free: health ministry",
-   "summary": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
-   "top": false,
-   "published": "2026-12-24T05:03:48+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "Beyond registration: recognising India’s invisible allied healthcare workforce",
-   "summary": "The NCAHP Act 2021 and the recently notified regulations are a step towards establishing a national framework for the allied healthcare workforce; their effectiveness must be assessed by whether they improve workforce planning, professional mobility and the.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/health/beyond-registration-recognising-indias-invisible-allied-healthcare-workforce/article71850162.ece",
-   "top": false,
-   "published": "2026-12-23T16:46:12+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "Food industry body seeks regulatory clarity on 'no palm oil' claims",
-   "summary": "Ind Food and Beverage Association in a statement said it supports “clear and accurate” ingredient labelling and discourages any use of ‘No Palm Oil’ labels that misleads consumers into believing that the absence of palm oil alone makes one product superior to.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/health/food-industry-body-seeks-regulatory-clarity-on-no-palm-oil-claims/article71849280.ece",
-   "top": false,
-   "published": "2026-12-23T13:56:21+00:00"
-  },
-  {
-   "category": "Health",
-   "headline": "From playgroup to parties: understanding the impact of peer pressure on mental health",
-   "summary": "Good friendships improve self-confidence and emotional health.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/health/from-playgroup-to-parties-understanding-the-impact-of-peer-pressure-on-mental-health/article71813177.ece",
-   "top": false,
-   "published": "2026-12-23T13:25:30+00:00"
   },
   {
    "category": "Law & Justice",
@@ -1892,148 +1982,148 @@
    "published": "2026-12-21T15:00:38+00:00"
   },
   {
-   "category": "Law & Justice",
-   "headline": "We must support the European court of human rights | Letter",
-   "summary": "The ECHR provides an incontrovertible historical record to which we can turn when there is the political will, writes Philip LeachYour delving into the National Archives underscores two lessons to remember about human rights (Blair wished to do business with Putin despite Chechen casualties, archives reveal, 17 December).",
+   "category": "Society",
+   "headline": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+   "summary": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk foodThe food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/law/2026/dec/20/we-must-support-the-european-court-of-human-rights",
+   "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
    "top": false,
-   "published": "2026-12-20T17:47:12+00:00"
+   "published": "2026-12-28T00:01:04+00:00"
   },
   {
-   "category": "Law & Justice",
-   "headline": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-   "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessaryRanulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney.",
+   "category": "Society",
+   "headline": "Greaves makes history with win to reach last 16",
+   "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T23:45:03+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+   "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T21:11:37+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "Two police motorcyclists seriously injured in M40 crash",
+   "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T19:55:12+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "Tributes to men killed in Christmas Day house fire",
+   "summary": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T19:27:49+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "Man in his 30s dies after Christmas Eve house fire",
+   "summary": "Firefighters rescued the man from the blaze at a home in west Belfast but he has since died in hospital.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T18:52:15+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "Rare The Hobbit book found in charity shop sells for £5,200",
+   "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T18:01:34+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "Man arrested in Christmas Day murder investigation",
+   "summary": "Police are investigating after a man in his 40s was found dead in Newton Aycliffe on Friday.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T17:57:39+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "When a Kathakali kireedam inspires a terracotta ode to Nature",
+   "summary": "At Sadanam Kathakali Academy in Palakkad, Sadanam Harikumar has given shape to an unusual structure that brings together art, architecture and philosophy.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/society/history-and-culture/this-terracotta-structure-in-palakkad-keralam-is-an-ode-to-mother-nature/article71742074.ece",
+   "top": false,
+   "published": "2026-12-27T17:03:17+00:00"
+  },
+  {
+   "category": "Society",
+   "headline": "How snacks are attempting a healthy makeover with a protein injection",
+   "summary": "Some experts worry consumers are paying a heavy premium to meet a need many don’t haveThere are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose ingredients you don’t understand, and indulge in an extremely moreish treat.But what if it were possible to do both?",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+   "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
    "top": false,
-   "published": "2026-12-20T15:57:53+00:00"
+   "published": "2026-12-27T16:20:42+00:00"
   },
   {
    "category": "Society",
-   "headline": "How the 'Hanging Judge' helped a pub become an Instagram hit",
-   "summary": "How a Welsh \"Hanging Judge\" helped make a London pub into a notorious 17th century execution spot.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
+   "headline": "Charmian Goldwyn obituary",
+   "summary": "My grandmother Charmian (Chum) Goldwyn, who has died aged 91, was a GP for 35 years until 2001 and then, in retirement in her 70s, she devoted her time to supporting people seeking asylum.Her work mainly involved assessing asylum seekers and providing medico-legal reports to support their applications that had often been rejected by the Home Office.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/27/charmian-goldwyn-obituary",
    "top": false,
-   "published": "2026-12-26T21:51:30+00:00"
+   "published": "2026-12-27T16:18:08+00:00"
   },
   {
    "category": "Society",
-   "headline": "Heavy rain and strong winds sweep in on Boxing Day",
-   "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+   "headline": "Navigating grief in the festive period | Letters",
+   "summary": "Calvin Goh reflects on the loss of his grandmother and explains how grief became thanks. Plus a letter from Dr Liz Rolls-FirthThe article by Poorna Bell (Facing your first Christmas without a loved one?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/navigating-grief-in-the-festive-period",
    "top": false,
-   "published": "2026-12-26T20:38:06+00:00"
+   "published": "2026-12-27T16:00:38+00:00"
   },
   {
    "category": "Society",
-   "headline": "Noisy seals spark coastal search",
-   "summary": "A lifeboat searches the coastline and coastguards abseil down cliffs after \"shouting\" is heard.",
+   "headline": "Ruth Jones rules out return of Gavin and Stacey to screens",
+   "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6kggn45e27xo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-26T18:27:51+00:00"
+   "published": "2026-12-27T15:45:04+00:00"
   },
   {
    "category": "Society",
-   "headline": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-   "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+   "headline": "Man charged with murder of teen stabbed in Eltham",
+   "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-26T16:57:16+00:00"
+   "published": "2026-12-27T15:14:10+00:00"
   },
   {
-   "category": "Society",
-   "headline": "Watch: Are Boxing Day sales as popular as they used to be?",
-   "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+   "category": "Literature",
+   "headline": "Tom Gauld’s bookish board game – cartoon",
+   "summary": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
    "top": false,
-   "published": "2026-12-26T16:45:35+00:00"
+   "published": "2026-12-27T16:00:54+00:00"
   },
   {
-   "category": "Society",
-   "headline": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-   "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+   "category": "Literature",
+   "headline": "NPR staffers recommend their fiction picks of 2026",
+   "summary": "If you love a good story, NPR staffers have suggestions from our Books We Love list: \"May We Feed the King,\" \"Carrying,\" \"The True Confessions of First Lady Freeman\" and \"A Bad Deal in Mormon Land.\"",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6081079/npr-staffers-recommend-their-fiction-picks-of-2026",
    "top": false,
-   "published": "2026-12-26T16:34:51+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Two men die in Christmas Day house fire",
-   "summary": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T14:16:51+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Watch: Thousands gather on beaches for festive swims",
-   "summary": "More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T14:02:08+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Watch: Beaches covered by thousands of seals in pupping season",
-   "summary": "More than 4,000 have been counted on one part of the Norfolk coast since September.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cr1559ddwk52o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T13:59:17+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Man killed and second in hospital after stabbing",
-   "summary": "A man in his 40s was pronounced dead at a home in Newton Aycliffe at 20:15 GMT on Christmas Day.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5zjjdw4yxvzo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T13:44:38+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Police investigating double murderer Simon Levy over new sexual assault reports",
-   "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T13:35:20+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Christmas tree mix-up leads to cannabis arrests",
-   "summary": "Concerned member of public thought Christmas trees were being stolen - but they were cannabis plants.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmjwwl8402lzo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T13:33:20+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
-   "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T13:18:48+00:00"
-  },
-  {
-   "category": "Society",
-   "headline": "Man dies following Christmas Day crash",
-   "summary": "The single-vehicle collision happened in Hilltown, County Down.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck200ej69p6lo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T11:07:30+00:00"
+   "published": "2026-12-27T13:09:47+00:00"
   },
   {
    "category": "Literature",
@@ -2145,15 +2235,6 @@
   },
   {
    "category": "Literature",
-   "headline": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
-   "summary": "Author, known for works on Lytton Strachey, Augustus John and George Bernard Shaw, showed biography ‘could be alive, funny, penetrating’The influential biographer Michael Holroyd, best known for his portraits of Lytton Strachey, Augustus John and George.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
-   "top": false,
-   "published": "2026-12-23T16:49:11+00:00"
-  },
-  {
-   "category": "Literature",
    "headline": "Novelist William Kennedy, who made Albany his muse, dies at 98",
    "summary": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
    "source": "NPR",
@@ -2162,13 +2243,22 @@
    "published": "2026-12-23T15:06:47+00:00"
   },
   {
-   "category": "Literature",
-   "headline": "Kannada version of Telugu children’s book released in Tirupati",
-   "summary": "",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/kannada-version-of-telugu-childrens-book-released-in-tirupati/article71849607.ece",
+   "category": "Arts & Culture",
+   "headline": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
+   "summary": "The celebrated novelist turned the camera on his family to document a day at his mother’s nail salon.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
    "top": false,
-   "published": "2026-12-23T14:53:53+00:00"
+   "published": "2026-12-27T14:00:54+00:00"
+  },
+  {
+   "category": "Arts & Culture",
+   "headline": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+   "summary": "Major was admired by John Berger and considered superior to LS Lowry – by Lowry himself. But the Wigan-born artist lived in squalor and died relatively unknown.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+   "top": false,
+   "published": "2026-12-27T10:00:47+00:00"
   },
   {
    "category": "Arts & Culture",
@@ -2262,30 +2352,12 @@
   },
   {
    "category": "Arts & Culture",
-   "headline": "David Firmstone obituary",
-   "summary": "My uncle David Firmstone, who has died aged 83, spent many years as an art teacher and local authority art adviser before becoming, in his mid-50s, a much-admired painter in his own right.He left his job as senior art adviser at Cheshire county council in 1998 to take up painting full-time, and never looked back, moving to the Isle of Wight, where its coast and downland became his main subject.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary",
-   "top": false,
-   "published": "2026-12-24T17:54:36+00:00"
-  },
-  {
-   "category": "Arts & Culture",
    "headline": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
    "summary": "Sunil Gupta’s shapshots of love, David Hockney’s farewell show, Michael Sorkin’s New York, Van Eyck’s Portraits and more – our critics look back on a brilliant year• More on the best culture of 2026.",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
    "top": false,
    "published": "2026-12-24T08:00:58+00:00"
-  },
-  {
-   "category": "Arts & Culture",
-   "headline": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
-   "summary": "The exhibits and experiences that stuck with me this year were an antidote to content that sucks us into endless scrolling.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
-   "top": false,
-   "published": "2026-12-24T05:00:53+00:00"
   },
   {
    "category": "Arts & Culture",
@@ -2304,6 +2376,42 @@
    "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
    "top": false,
    "published": "2026-12-23T14:00:34+00:00"
+  },
+  {
+   "category": "Film & TV",
+   "headline": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+   "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess DurgaControversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premiere.The makers of.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+   "top": false,
+   "published": "2026-12-27T18:09:21+00:00"
+  },
+  {
+   "category": "Film & TV",
+   "headline": "Kannada cinema in 2026: Sandalwood needs a creative reset",
+   "summary": "In 2027, the industry would want to improve on its usual problems of poor writing and understanding the changing audience preferences.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/entertainment/movies/kannada-cinema-in-2026-sandalwood-needs-a-creative-reset/article71861813.ece",
+   "top": false,
+   "published": "2026-12-27T15:43:20+00:00"
+  },
+  {
+   "category": "Film & TV",
+   "headline": "‘The Apothecary Diaries’ Season 3 Cour 1 review: In fine fettle, and still a cut above the court",
+   "summary": "When the writing, visual artistry and music coalesce with this much assurance, it is little wonder ‘The Apothecary Diaries’ has become one of the most cherished and critically celebrated anime of its generation.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/entertainment/movies/the-apothecary-diaries-season-3-cour-1-review-in-fine-fettle-and-still-a-cut-above-the-court/article71861701.ece",
+   "top": false,
+   "published": "2026-12-27T11:07:13+00:00"
+  },
+  {
+   "category": "Film & TV",
+   "headline": "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out",
+   "summary": "Starring Nayanthara as the female lead, the film will be released in theatres on May 27, 2027.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/entertainment/movies/monster-first-look-salman-khan-vamshi-paidipally-nayanthara-vishal-mishra-dil-raju/article71861601.ece",
+   "top": false,
+   "published": "2026-12-27T09:18:09+00:00"
   },
   {
    "category": "Film & TV",
@@ -2405,40 +2513,58 @@
    "published": "2026-12-25T05:11:33+00:00"
   },
   {
-   "category": "Film & TV",
-   "headline": "Telugu cinema in 2026: The year the underdog earned the spotlight",
-   "summary": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs.",
+   "category": "Music",
+   "headline": "Anahita and Apoorva are finding their place in the Carnatic music firmament",
+   "summary": "The young siblings, who performed recently at Sri Parthasarathy Swami Sabha’s Margazhi festival 2026, seems to have learnt the art of putting together an engaging concert.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
+   "url": "https://www.thehindu.com/entertainment/music/anahita-apoorva-sisters-seamless-musical-dialogue/article71840203.ece",
    "top": false,
-   "published": "2026-12-25T04:02:04+00:00"
+   "published": "2026-12-27T11:43:49+00:00"
   },
   {
-   "category": "Film & TV",
-   "headline": "Telugu cinema 2026 in review: Best films, biggest misses and hidden gems",
-   "summary": "Star-led spectacles stumbled on tired tropes and graphic violence, while smaller and mid-budget films with engaging narratives showed what audiences really wanted.",
+   "category": "Music",
+   "headline": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+   "summary": "The former Doctor Who star loves East 17 and fully commits to singing Rhianna at karaoke, but which 90s angst-pop classic allows her to do some surreptitious swearing?The first song I fell in love with It’s Alright by East 17.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+   "top": false,
+   "published": "2026-12-27T09:00:46+00:00"
+  },
+  {
+   "category": "Music",
+   "headline": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+   "summary": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preservedHundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise towers and.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+   "top": false,
+   "published": "2026-12-27T08:00:47+00:00"
+  },
+  {
+   "category": "Music",
+   "headline": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+   "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next yearThis year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+   "top": false,
+   "published": "2026-12-27T08:00:45+00:00"
+  },
+  {
+   "category": "Music",
+   "headline": "Unusual choices and engaging raga elaborations marked Vasudha Ravi’s concert",
+   "summary": "The vocalist, who performed for Mudhra’s Margazhi Mahotsavam 2026, was accompanied by V.V. Srinivasa Rao on the violin, B. Sivaraman on the mridangam and Alathur T. Rajaganesh on the kanjira.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/movies/telugu-cinema-2026-in-review-best-films-biggest-misses-and-hidden-gems/article71840271.ece",
+   "url": "https://www.thehindu.com/entertainment/music/vasudha-ravi-mudhra-concert-review-dhenuka-raga-elaboration/article71848689.ece",
    "top": false,
-   "published": "2026-12-25T03:43:41+00:00"
+   "published": "2026-12-27T06:36:35+00:00"
   },
   {
-   "category": "Film & TV",
-   "headline": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
-   "summary": "The Bollywood star returns after a three-year break – starring alongside his daughter Suhana as he plays a hitman seeking vengeanceShah Rukh Khan’s all-star Christmas action extravaganza runs to three hours 20 minutes, because the success of March’s four-hour Dhurandhar sequel shows that overriding your editors doesn’t preclude having a hit.",
+   "category": "Music",
+   "headline": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
+   "summary": "Roberts, who also went by the stage name Greg Dread, started playing drums when he was 11Greg Roberts, a founding member of the band Big Audio Dynamite, has died aged 70.The drummer passed suddenly after a brief illness on 24 December, his band Dreadzone said in a statement on Instagram.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+   "url": "https://www.theguardian.com/culture/2026/dec/27/greg-roberts-big-audio-dynamite-drummer-dead-aged-70",
    "top": false,
-   "published": "2026-12-24T17:51:08+00:00"
-  },
-  {
-   "category": "Film & TV",
-   "headline": "Márta Mészáros obituary",
-   "summary": "Hungarian film director acclaimed for her intimate, skilful films on women’s lives and her homeland’s historyAlthough female film directors have existed since the dawn of cinema, there is still debate about how the “female gaze” differs (if at all) from the male one.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
-   "top": false,
-   "published": "2026-12-24T16:23:22+00:00"
+   "published": "2026-12-27T01:46:40+00:00"
   },
   {
    "category": "Music",
@@ -2451,12 +2577,21 @@
   },
   {
    "category": "Music",
-   "headline": "Unusual choices and engaging raga elaborations marked Vasudha Ravi’s concert",
-   "summary": "The vocalist, who performed for Mudhra’s Margazhi Mahotsavam 2026, was accompanied by V.V. Srinivasa Rao on the violin, B. Sivaraman on the mridangam and Alathur T. Rajaganesh on the kanjira.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/music/vasudha-ravi-mudhra-concert-review-dhenuka-raga-elaboration/article71848689.ece",
+   "headline": "The best songs of 2026 … you might not have heard",
+   "summary": "From a sax-drenched ballad to experimental psych, Guardian writers pick their favourite underheard songs of the yearDedicated to Lavanderos, Honduras, and conceived as a journey on a little red bus, Copenhagen-based Xenia Xamanek’s Busito Rojo finds its sense of place in movement, routine and familiarity.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
    "top": false,
-   "published": "2026-12-26T07:46:17+00:00"
+   "published": "2026-12-26T10:00:19+00:00"
+  },
+  {
+   "category": "Music",
+   "headline": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
+   "summary": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece",
+   "top": false,
+   "published": "2026-12-26T07:59:16+00:00"
   },
   {
    "category": "Music",
@@ -2496,15 +2631,6 @@
   },
   {
    "category": "Music",
-   "headline": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
-   "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming musicWith the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an inconvenient and outdated medium.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
-   "top": false,
-   "published": "2026-12-24T13:00:24+00:00"
-  },
-  {
-   "category": "Music",
    "headline": "'Music belongs to the moment': Patti Smith's guitarist Lenny Kaye is 'Goin' Local'",
    "summary": "Kaye's collaboration with Smith began in 1971 and continues to this day. He says she taught him to trust his musical sensibilities — and to always keep evolving. Originally broadcast July 9, 2026.",
    "source": "NPR",
@@ -2522,175 +2648,166 @@
    "published": "2026-12-24T10:00:00+00:00"
   },
   {
-   "category": "Music",
-   "headline": "Ganesh Rajagopalan’s Thribinna: A symphony of strings",
-   "summary": "Released as an album a year ago, the concept will be presented live on December 25, with Ganesh joined by 14 of his students.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/music/ganesh-rajagopalans-thribinna-a-symphony-of-strings/article71847970.ece",
-   "top": false,
-   "published": "2026-12-24T09:34:36+00:00"
-  },
-  {
-   "category": "Music",
-   "headline": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
-   "summary": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece",
-   "top": false,
-   "published": "2026-12-23T17:06:44+00:00"
-  },
-  {
-   "category": "Music",
-   "headline": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
-   "summary": "State broadcaster RTVE announces country is pulling out of event for second consecutive year as a protestSpain will not take part in next year’s Eurovision song contest in protest at Israel’s participation in the event, the state broadcaster RTVE has.",
+   "category": "Sports",
+   "headline": "NFL roundup: Chiefs spoil Purdy’s party and beat 49ers; Jets thrash Patriots after Smith’s injury",
+   "summary": "San Francisco QB struggles on his 27th birthdayBackup Klubnik steps up to beat New EnglandRavens snap winless streak with OT field goalMiami lose to Chargers in battle of NFL’s worstPatrick Mahomes threw for 196 yards and two touchdowns, the Chiefs shut down the highest-scoring offense in the NFL, and Kansas City continued their mastery of the 49ers with a victory Sunday.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+   "url": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
    "top": false,
-   "published": "2026-12-23T12:28:34+00:00"
+   "published": "2026-12-28T00:37:40+00:00"
   },
   {
-   "category": "Music",
-   "headline": "S. Swaminathan takes a leaf from DKJ’s style book",
-   "summary": "“The emerging Carnatic vocalist maintained a steady, unhurried pace at his concert during The Music Academy’s December 2026 festival.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/music/s-swaminathan-music-academy-concert-review/article71848218.ece",
+   "category": "Sports",
+   "headline": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+   "summary": "Greaves defeats Jack Drayton 4-2 at Alexandra PalaceLuke Littler beats Scott Williams 4-2 in round threeThis grandest of darting stages has seen it all but every once in a while a player arrives who redefines the boundaries of our expectations.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
    "top": false,
-   "published": "2026-12-23T11:39:54+00:00"
+   "published": "2026-12-27T23:59:50+00:00"
   },
   {
-   "category": "Music",
-   "headline": "S. Sowmya’s music: Where scholarship meets aesthetics",
-   "summary": "The senior Carnatic vocalist presented a compelling blend of rare and familiar compositions at The Music Academy’s December 2026 festival.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/entertainment/music/s-sowmya-music-academy-december-2026-concert-review/article71848333.ece",
+   "category": "Sports",
+   "headline": "Who has made Troy's Premier League team of the week?",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
    "top": false,
-   "published": "2026-12-23T10:34:24+00:00"
+   "published": "2026-12-27T23:56:04+00:00"
   },
   {
-   "category": "Music",
-   "headline": "Joy Oladokun considers the weight of hope on her latest album",
-   "summary": "After a brutal touring cycle for two albums in two years, Oladokun stepped away from the music industry and found her emotional center. The result is Hope Is A Heavy Thing.",
+   "category": "Sports",
+   "headline": "PDC world darts: Beau Greaves becomes first-ever woman to reach last 16, Luke Littler advances – as it happened",
+   "summary": "The defending champion Luke Littler defeated Scott Williams after Beau Greaves’ historic victory over Jack DraytonSchindler lands a punishing early blow, taking out a 164 finish to break the Ratajski throw.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+   "top": false,
+   "published": "2026-12-27T23:25:57+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+   "summary": "Coach was contracted until after now-postponed Asian CupSocceroos next play in March; World Cup qualifying starts in SeptemberSocceroos coach Tony Popovic has quit to take up a job in club football, leaving Football Australia scrambling to find his.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+   "top": false,
+   "published": "2026-12-27T23:24:49+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+   "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T23:21:56+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "How Rashford gave Man Utd something different in number nine role",
+   "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T23:21:05+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+   "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T23:01:46+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Should Arsenal's goal have been ruled out for handball?",
+   "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T23:01:18+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+   "summary": "‘We didn’t defend well enough and they scored’Frank hits out over Havertz’s controversial openerMikel Arteta said that Arsenal only had themselves to blame after failing to see out victory against relegation-threatened Crystal Palace, cutting their lead at.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+   "top": false,
+   "published": "2026-12-27T22:43:46+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Woods wants to play majors in 2027 after 'long journey'",
+   "summary": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T22:11:59+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Arsenal goal was handball - Frank",
+   "summary": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a handball and is pleased after side fought back to claim a draw at Selhurst Park.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T21:50:12+00:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Munster defeat Leinster in gruelling affair",
+   "summary": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
+   "top": false,
+   "published": "2026-12-27T21:45:36+00:00"
+  },
+  {
+   "category": "Food",
+   "headline": "Regional food dining serves up local history",
+   "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. One restaurant in Philadelphia offers dishes highlighting Pennsylvania Dutch traditions.",
    "source": "NPR",
-   "url": "https://www.npr.org/sections/world-cafe/2026/12/22/nx-s1-6070853/joy-oladokun-album-hope-is-a-heavy-thing",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6087996-e1/regional-food-dining-serves-up-local-history",
    "top": false,
-   "published": "2026-12-22T13:30:00+00:00"
+   "published": "2026-12-27T22:01:24+00:00"
   },
   {
-   "category": "Sports",
-   "headline": "Joe Burrow throws four TDs as Bengals rout Colts to close in on AFC North title",
-   "summary": "Cincinnati punish five turnovers in 41-23 victorySamaje Perine rushes for 137 yards in IndianapolisBengals can clinch division with two more winsJoe Burrow tossed four touchdowns as the Cincinnati Bengals punished a slew of errors to defeat the Indianapolis.",
+   "category": "Food",
+   "headline": "How to make the perfect raw brussels sprout salad – recipe | Felicity Cloake's How to make the perfect…",
+   "summary": "The unfairly maligned seasonal vegetable has rare power when served raw.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup",
+   "url": "https://www.theguardian.com/food/2026/dec/27/how-to-make-the-perfect-raw-brussels-sprout-salad-recipe",
    "top": false,
-   "published": "2026-12-27T00:57:54+00:00"
+   "published": "2026-12-27T13:00:51+00:00"
   },
   {
-   "category": "Sports",
-   "headline": "Is the injury time out law flawed?",
-   "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-27T00:10:58+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Donnarumma needs to be taken out of Man City team - Rooney",
-   "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-27T00:10:52+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-   "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T23:41:23+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
-   "summary": "Matildas star shares news in set of wintry photos on social media, saying ‘I didn’t snow love could be this good’Get our breaking news email, free app or daily news podcastThe Australian sporting power couple Nathan Cleary and Mary Fowler have delighted their.",
+   "category": "Food",
+   "headline": "Georgina Hayden’s recipe for Christmas leftover veg tarte tatin",
+   "summary": "You might find yourself saving Christmas veggie leftovers on purpose just to make this fabulously moreish savoury tartWhile this recipe was developed to solve the annual “what to do with leftover Christmas veg” dilemma, it is so delicious that we now cook the vegetables especially just to make it.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
+   "url": "https://www.theguardian.com/food/2026/dec/27/christmas-leftover-vegetables-tarte-tatin-recipe-georgina-hayden",
    "top": false,
-   "published": "2026-12-26T23:20:56+00:00"
+   "published": "2026-12-27T11:00:49+00:00"
   },
   {
-   "category": "Sports",
-   "headline": "'You have to think to change something' - Maresca on Donnarumma error",
-   "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T23:02:03+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-   "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T22:37:47+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Contentious Hull equaliser earns draw with Liverpool",
-   "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T22:37:30+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
-   "summary": "Gianluigi Donnarumma blundered again in conceding but fine goals by Erling Haaland and Jérémy Doku gave Manchester City a 2-1 win at Newcastle, for whom Jacob Murphy scoredThe players are out …Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide.",
+   "category": "Food",
+   "headline": "‘Twelve restaurants from 2026 that shine fluorescently in my mind’ | Grace Dent on restaurants",
+   "summary": "It must come as a relief to chefs that they usually see me only once. There are, however, some places I’d return to in an instantTo every restaurateur’s great relief, they usually see me only once.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+   "url": "https://www.theguardian.com/food/2026/dec/27/12-best-restaurants-from-2026-grace-dent-reviews",
    "top": false,
-   "published": "2026-12-26T22:37:30+00:00"
+   "published": "2026-12-27T06:00:42+00:00"
   },
   {
-   "category": "Sports",
-   "headline": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-   "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+   "category": "Food",
+   "headline": "New Mexico's spicy take on holiday cookies",
+   "summary": "Only New Mexico could have a state cookie dusted with chile powder. It adds savory spice to a sweet that's especially popular during Christmas season.",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090608/new-mexicos-spicy-take-on-holiday-cookies",
    "top": false,
-   "published": "2026-12-26T22:37:25+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Ipswich end four-match losing streak with goalless draw against Brentford",
-   "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T22:37:20+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Hinshelwood stars as Brighton dominate struggling Fulham",
-   "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T22:37:14+00:00"
-  },
-  {
-   "category": "Sports",
-   "headline": "Sunderland win at Everton as pressure mounts on Moyes",
-   "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-   "top": false,
-   "published": "2026-12-26T22:37:09+00:00"
+   "published": "2026-12-26T22:21:32+00:00"
   },
   {
    "category": "Food",
@@ -2775,48 +2892,12 @@
   },
   {
    "category": "Food",
-   "headline": "Rachel Roddy’s recipe for roast rolled pork with rosemary and fennel seeds, Lazio-style | A kitchen in Rome",
-   "summary": "Whether you’re serving it for a celebration with potatoes, greens and apple sauce, or making an epic sandwich with the leftovers, this Italian classic always deliversFor more than 20 years, my husband and I have driven from Rome to the Castelli Romani (Roman castles) to entrust our joints to the most symmetrical man I know, our osteopath.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/food/2026/dec/24/roast-rolled-pork-porchetta-rosemary-fennel-seeds-recipe-rachel-roddy",
-   "top": false,
-   "published": "2026-12-24T06:00:53+00:00"
-  },
-  {
-   "category": "Food",
    "headline": "Who can take credit for baklava? It's a sticky question",
    "summary": "UNESCO recently declared baklava to be part of humanity's intangible cultural heritage. But its nomination from Turkey and Azerbaijan has ruffled some culinary feathers.",
    "source": "NPR",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6062484/baklava",
    "top": false,
    "published": "2026-12-23T23:04:07+00:00"
-  },
-  {
-   "category": "Food",
-   "headline": "What to drink with Christmas lunch",
-   "summary": "Wine has a lot of heavy lifting to do on 25 December – you need something food-friendly that can stand up to all the other flavours on the tableCivilisation is divided between those who like surprises and those who don’t.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/food/2026/dec/23/what-to-drink-with-christmas-lunch-wine",
-   "top": false,
-   "published": "2026-12-23T13:00:33+00:00"
-  },
-  {
-   "category": "Food",
-   "headline": "Britain’s top chefs reveal their tips for cooking the perfect Christmas turkey",
-   "summary": "How to avoid common pitfalls such as overcooking your festive bird, according to Michelin-starred chefsAs everyone begins to prepare their Christmas dinner, one of the great annual debates rages on: how to cook a turkey without it becoming dry.John Williams, the executive chef of the Ritz London, has said that everyone in Britain overcooks their turkey.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/food/2026/dec/23/britains-top-chefs-tips-cooking-perfect-christmas-turkey-michelin",
-   "top": false,
-   "published": "2026-12-23T08:00:27+00:00"
-  },
-  {
-   "category": "Food",
-   "headline": "Turkey tips for beginners | Kitchen aide",
-   "summary": "First of all, look at the turkey as just a very big roast chicken. A cooking thermometer and giving it a good rest before serving will make a big difference, tooI’m cooking the turkey for the first time this Christmas. Help!",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/food/2026/dec/22/turkey-tips-for-beginners-christmas-dinner-kitchen-aide",
-   "top": false,
-   "published": "2026-12-22T13:00:04+00:00"
   },
   {
    "category": "Travel",
@@ -2874,57 +2955,84 @@
   },
   {
    "category": "Lifestyle",
-   "headline": "Inside one of Australia’s busiest pools: ‘We have 1.3 million people come through the door’",
-   "summary": "It may not have Olympic-length facilities but the Hurstville aquatic centre draws a huge crowd – and boasts ‘the Rolls-Royce of creches’Get our weekend culture and lifestyle emailIt’s the first day of summer at one of the busiest pools in Australia, and the.",
+   "headline": "Why we built a 40ft garden in the shape of a vulva",
+   "summary": "We couldn’t conceive. We needed inspiration. Could shaping our garden like a reproductive organ boost our fertility chances?Back in 2020, my husband and I had just recovered from our third miscarriage.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/hurstville-aquatic-centre-sydney-pool",
+   "url": "https://www.theguardian.com/wellness/2026/dec/28/vulva-garden-well-actually",
    "top": false,
-   "published": "2026-12-26T19:00:31+00:00"
+   "published": "2026-12-27T17:00:55+00:00"
   },
   {
    "category": "Lifestyle",
-   "headline": "The moment I knew: I turned him down in high school – 17 years later on New Year’s Eve, he changed my mind",
-   "summary": "Lizzie McRae was having a summer fling with Robbie.",
+   "headline": "10 unexpected items you can use your FSA funds on before they disappear in January",
+   "summary": "Compression socks, red-light therapy masks and high-end skincare products can all be eligible for FSA fundsSign up for the Filter US newsletter, your weekly guide to buying fewer, better thingsIt’s almost 2027, which means if you have a flexible spending account (FSA) set up with your employer, the clock is ticking: you may need to use the money by 31 December or lose it.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-moment-i-knew-new-years-eve-circus",
+   "url": "https://www.theguardian.com/thefilter-us/2026/dec/27/fsa-flexible-spending-account",
    "top": false,
-   "published": "2026-12-26T19:00:30+00:00"
+   "published": "2026-12-27T15:15:53+00:00"
   },
   {
    "category": "Lifestyle",
-   "headline": "For our dog’s birthday, we considered a day trip to his ‘birth’ home. Would seeing his parents make him sad? | Ranjana Srivastava",
-   "summary": "Would the smells of his first home stir recognition? And if he recognised his mother, would he assign blame to us?When I come home, arms laden with bags, I am not expecting the dog to bolt through the tiny crack in the front door.",
+   "headline": "Jello, leeks and nine more food trends set to define 2027, according to top US chefs and experts",
+   "summary": "Carla Lalli, Sohla El-Waylly and other star chefs and founders talk Jello, vermouth – and why restaurant menus keep getting smallerDownload the Guardian’s Feast app, featuring more than 8,000 recipes by dozens of global chefsThis year gave us protein sparkling water, the Maldon sea salt scandal and cyclospora.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/27/dog-birthday-trip-to-birth-home-anthropomorphising-pets",
+   "url": "https://www.theguardian.com/food/2026/dec/27/top-chefs-predictions",
    "top": false,
-   "published": "2026-12-26T19:00:29+00:00"
+   "published": "2026-12-27T15:00:53+00:00"
   },
   {
    "category": "Lifestyle",
-   "headline": "‘Like biting into a melted chocolate bar’: we tested three hot chocolates – and Starbucks did not win",
-   "summary": "Our in-office taste test pitted an inexpensive childhood classic against two elevated options and the results weren’t as predictableIt seems a shame to skate through an entire holiday season without enjoying a steaming mug of hot chocolate.But amidst the tins, boxes and fancy shmancy mixes, which cocoa is best?",
+   "headline": "The kindness of strangers: As an intimidated trainee reporter, I was granted a seemingly impossible interview",
+   "summary": "It was late one night in 1972 and the UK had just emerged from the first miners’ strike.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/26/best-hot-chocolate",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-kindness-of-strangers-trainee-reporter-seeking-impossible-interview",
    "top": false,
-   "published": "2026-12-26T15:15:24+00:00"
+   "published": "2026-12-27T14:00:54+00:00"
   },
   {
    "category": "Lifestyle",
-   "headline": "These feral cats fight DC’s rats: a non-profit initiative spreads love and reduces vermin",
-   "summary": "The Blue Collar Cats program matches unsocialized cats with residents in search of help with a common household problemDC has a rat problem.",
+   "headline": "How to have an existential crisis and (kind of) enjoy it | Nadine Levy",
+   "summary": "There is a temptation to bypass a good crisis or squeeze a useful lesson out of it. Instead, I choose to follow the example of a good BuddhistGet our weekend culture and lifestyle emailA friend of mine is a clown. Like, a literal clown. That’s her job.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/26/washington-dc-rats-blue-collar-cats",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/28/how-to-have-an-existential-crisis-and-kind-of-enjoy-it",
    "top": false,
-   "published": "2026-12-26T15:00:24+00:00"
+   "published": "2026-12-27T14:00:53+00:00"
   },
   {
    "category": "Lifestyle",
-   "headline": "From sugar swaps to patient parenting: 13 wellness hacks that changed our lives in 2026",
-   "summary": "As Guardian writers and editors, we cover a lot of lifestyle trends. Here are the ones that personally worked for usEarlier this year, I wrote a piece about “full nesters” – parents whose adult children have returned to live at home.",
+   "headline": "Philippa Dunne looks back: ‘Anne in Motherland is me at 13, trying to fit in’",
+   "summary": "The actor and writer on zoning out at school, finding her tribe on the Dublin comedy circuit, and being in awe of Joanna LumleyBorn in County Dublin in 1981 and raised in County Mayo, Philippa Dunne is an actor and writer.",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/philippa-dunne-actor-writer-looks-back-anne-motherland-amandaland",
    "top": false,
-   "published": "2026-12-26T12:00:23+00:00"
+   "published": "2026-12-27T14:00:52+00:00"
+  },
+  {
+   "category": "Lifestyle",
+   "headline": "The party that went wrong: it started at 11am – and no one wanted to be there. Welcome to hell",
+   "summary": "The occasion was a pro-celebrity golf gathering and, when the fog came down, the golfers couldn’t play. Instead, the ‘celebrations’ beganThe event was a pro-celebrity golf tournament in St Andrews and the year was around 2001.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-party-that-went-wrong-it-started-at-11am-and-no-one-wanted-to-be-there-welcome-to-hell",
+   "top": false,
+   "published": "2026-12-27T12:00:52+00:00"
+  },
+  {
+   "category": "Lifestyle",
+   "headline": "How to stop New Year’s Eve from being the worst | Dave Schilling",
+   "summary": "Unrealized hopes and exorbitant costs have made me a New Year’s hater.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
+   "top": false,
+   "published": "2026-12-27T12:00:52+00:00"
+  },
+  {
+   "category": "Lifestyle",
+   "headline": "Dining across the divide: ‘As a Green, I’d never met anyone who’d worked in the oil and gas industry before’",
+   "summary": "A retired Shell executive and a young climate ​a​dvocate debate ​the impact o​f​ fossil fuels around the world. Can they find a middle ground?• Want to meet someone from across the divide? Click here to find out howNeil, 64, EdinburghOccupation Retired.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/dining-across-the-divide-neil-kai",
+   "top": false,
+   "published": "2026-12-27T12:00:50+00:00"
   },
   {
    "category": "Lifestyle",
@@ -2981,157 +3089,121 @@
    "published": "2026-12-25T03:59:39+00:00"
   },
   {
-   "category": "Lifestyle",
-   "headline": "2026 trends we are bidding goodbye to: ‘Hidden gem’ restaurants, running raves, and virality for the sake of it",
-   "summary": "This year has given us questionable trends and unsolicited opinions to last a lifetime. Naturally, we have a few opinions of our own. Consider this your annual invitation to agree, disagree or get mildly offended.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/life-and-style/2026-trends-we-are-bidding-goodbye-to-hidden-gem-restaurants-running-raves-and-virality-for-the-sake-of-it/article71844452.ece",
+   "category": "Opinion",
+   "headline": "Mohan Bhagwat’s three-child formula responds to manufactured anxiety",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/opinion/columns/mohan-bhagwats-3-child-formula-responds-to-manufactured-anxiety-11023246/",
    "top": false,
-   "published": "2026-12-25T03:43:57+00:00"
-  },
-  {
-   "category": "Lifestyle",
-   "headline": "Bishop’s House’s 50-foot-tall Christmas star",
-   "summary": "The Estrela Natal at the Bishop’s House in Fort Kochi has a 50-foot high star.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/life-and-style/bishops-houses-50-foot-tall-christmas-star/article71848526.ece",
-   "top": false,
-   "published": "2026-12-24T18:34:50+00:00"
+   "published": "2026-12-28T00:50:35+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "We may live in a world of hatred and greed. But we must choose community and love – actually | Zoe Daniel",
-   "summary": "Let’s make a new year resolution to not give in to the purveyors of gloom who fuel outrage and pessimism.",
+   "headline": "Once upon an energy crisis, from which ordinary Indians were shielded",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/opinion/columns/india-energy-security-strait-of-hormuz-global-oil-crisis-11023224/",
+   "top": false,
+   "published": "2026-12-28T00:45:57+00:00"
+  },
+  {
+   "category": "Opinion",
+   "headline": "On factory floors, in mines, enforce safety",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/opinion/editorials/india-industrial-workplace-safety-mining-accidents-worker-deaths-11023171/",
+   "top": false,
+   "published": "2026-12-28T00:40:09+00:00"
+  },
+  {
+   "category": "Opinion",
+   "headline": "Open up conversation on online safety, freedom",
+   "summary": "",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/opinion/editorials/india-online-safety-regulations-cybercrime-digital-fraud-11023214/",
+   "top": false,
+   "published": "2026-12-28T00:30:16+00:00"
+  },
+  {
+   "category": "Opinion",
+   "headline": "The best of: First Dog on the Moon cartoons 2026 | First Dog on the Moon",
+   "summary": "Manners! Pervert glasses! Technodystopia!",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/27/we-may-live-in-a-world-of-hatred-and-greed-but-we-must-choose-community-and-love-actually",
+   "url": "https://www.theguardian.com/commentisfree/gallery/2026/dec/28/the-best-of-first-dog-on-the-moon-cartoons-2026",
    "top": false,
-   "published": "2026-12-26T19:00:31+00:00"
+   "published": "2026-12-27T23:01:03+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "In praise of imperfection",
-   "summary": "A world populated by perfectly rational, perfectly behaved, and perfectly predictable human beings will be an unbearably dull place.",
+   "headline": "India’s Gen Z is testing the speed of democracy",
+   "summary": "The challenge is to translate online outrage into meaningful democratic accountability and reform.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/in-praise-of-imperfection/article71838150.ece",
+   "url": "https://www.thehindu.com/opinion/lead/indias-gen-z-is-testing-the-speed-of-democracy/article71862518.ece",
    "top": false,
-   "published": "2026-12-26T17:58:54+00:00"
+   "published": "2026-12-27T19:25:14+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "Cooking with firewood",
-   "summary": "Things have changed for the better as kitchens have undergone a metamorphosis.",
+   "headline": "Resist the shift to power-based trading order",
+   "summary": "India’s interim trade deal with the United States also tests its commitment to multilateralism and equitable global trade.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/cooking-with-firewood/article71849816.ece",
+   "url": "https://www.thehindu.com/opinion/op-ed/resist-the-shift-to-power-based-trading-order/article71862559.ece",
    "top": false,
-   "published": "2026-12-26T17:57:56+00:00"
+   "published": "2026-12-27T19:21:06+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "Everyday discipline shows results",
-   "summary": "A small change in routine can transform productivity and perspective.",
+   "headline": "A chance to shape better tech design",
+   "summary": "India’s consultation paper calls online safety a “collective responsibility”, naming parents and teachers alongside government and platforms.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/everyday-discipline-shows-results/article71849896.ece",
+   "url": "https://www.thehindu.com/opinion/op-ed/a-chance-to-shape-better-tech-design/article71861801.ece",
    "top": false,
-   "published": "2026-12-26T17:57:29+00:00"
+   "published": "2026-12-27T19:16:25+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "The taste that never fades",
-   "summary": "The yummy bites on the way back from school.",
+   "headline": "Innovation for canal-irrigated farmers",
+   "summary": "A pilot of gravity-based piped irrigation has shown that farmers are ready to diversify their crops if they have control of water.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/the-taste-that-never-fades/article71849930.ece",
+   "url": "https://www.thehindu.com/opinion/op-ed/innovation-for-canal-irrigated-farmers/article71861809.ece",
    "top": false,
-   "published": "2026-12-26T17:57:01+00:00"
+   "published": "2026-12-27T19:06:52+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "When admiration does history a disservice",
-   "summary": "Exoticising past achievements by treating them as miraculous.",
+   "headline": "False flag: On the restrictions on OCI cardholders",
+   "summary": "Restrictions on OCI cardholders are meant to stifle criticism of the government.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/when-admiration-does-history-a-disservice/article71849963.ece",
+   "url": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece",
    "top": false,
-   "published": "2026-12-26T17:56:42+00:00"
+   "published": "2026-12-27T18:59:40+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "The dying art of condolence messages",
-   "summary": "With instant messaging, it’s now just an ‘RIP’ and an emoticon.",
+   "headline": "Hazardous dive: On safety regulations in mines in India",
+   "summary": "India must strictly enforce safety regulations in mines.",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/the-dying-art-of-condolence-messages/article71838490.ece",
+   "url": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece",
    "top": false,
-   "published": "2026-12-26T17:50:12+00:00"
+   "published": "2026-12-27T18:51:59+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "When gods met",
-   "summary": "How about a front-row seat at the celestial event?",
+   "headline": "Corrections and Clarifications – December 28, 2026",
+   "summary": "",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/open-page/when-gods-met/article71838220.ece",
+   "url": "https://www.thehindu.com/opinion/Readers-Editor/corrections-and-clarifications/corrections-and-clarifications-december-28-2026/article71862680.ece",
    "top": false,
-   "published": "2026-12-26T17:49:45+00:00"
+   "published": "2026-12-27T17:43:06+00:00"
   },
   {
    "category": "Opinion",
-   "headline": "All the evidence says it's bad for me, so why can’t I get off social media? | Devi Sridhar",
-   "summary": "The original idea is still meaningful: we want to feel part of something bigger than ourselves.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/social-media-addiction-mental-health-evidence",
-   "top": false,
-   "published": "2026-12-26T12:00:21+00:00"
-  },
-  {
-   "category": "Opinion",
-   "headline": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-   "summary": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-   "top": false,
-   "published": "2026-12-26T11:00:20+00:00"
-  },
-  {
-   "category": "Opinion",
-   "headline": "The equity question in the U.K.’s carbon taxation",
-   "summary": "India’s carbon credits deserve more than a discount.",
+   "headline": "Letters to The Editor — December 28, 2026",
+   "summary": "",
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/op-ed/the-equity-question-in-the-uks-carbon-taxation/article71857143.ece",
+   "url": "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-28-2026/article71862660.ece",
    "top": false,
-   "published": "2026-12-26T09:16:27+00:00"
-  },
-  {
-   "category": "Opinion",
-   "headline": "The road ahead for India along the LAC",
-   "summary": "India must overcome terrain and bureaucratic hurdles to strengthen frontier connectivity.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/lead/the-road-ahead-for-india-along-the-lac/article71857107.ece",
-   "top": false,
-   "published": "2026-12-26T09:13:40+00:00"
-  },
-  {
-   "category": "Opinion",
-   "headline": "Justice denied: on ‘encounter’ killings in West Bengal",
-   "summary": "A spate of ‘encounter’ killings in West Bengal raises human rights concerns.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/editorial/justice-denied-on-encounter-killings-in-west-bengal/article71856677.ece",
-   "top": false,
-   "published": "2026-12-26T07:27:55+00:00"
-  },
-  {
-   "category": "Opinion",
-   "headline": "Ties in turmoil: on India-Bangladesh ties",
-   "summary": "Bangladesh missed an opportunity to rebuild its democracy.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
-   "top": false,
-   "published": "2026-12-26T07:26:48+00:00"
-  },
-  {
-   "category": "Opinion",
-   "headline": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
-   "summary": "I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to surviveIn October this year, I enrolled as a student at the Islamic University of Gaza.",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-   "top": false,
-   "published": "2026-12-26T07:00:16+00:00"
+   "published": "2026-12-27T17:39:50+00:00"
   }
  ],
  "context": [
